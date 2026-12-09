@@ -628,6 +628,7 @@ function writeDigest(data, file) {
     out.push('', '## All chats (uuid | first day | hours | title), for topic tagging');
     for (const s of chats) out.push(`${s.uuid} | ${dayKey(new Date(s.start))} | ${(s.min / 60).toFixed(1)} | ${s.title || '(untitled)'}`);
   }
+  fs.mkdirSync(path.dirname(path.resolve(file)), { recursive: true });
   fs.writeFileSync(file, out.join('\n'));
 }
 
