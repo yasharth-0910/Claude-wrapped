@@ -1,0 +1,14 @@
+# personal output: never commit these
+claude-recap-output/
+claude-recap-*.html
+claude-recap-*.json
+insights.json
+topics.json
+digest.md
+*.zip
+conversations.json
+export/
+
+node_modules/
+.DS_Store
+*.log
